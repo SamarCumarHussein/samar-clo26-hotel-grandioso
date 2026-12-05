@@ -60,6 +60,7 @@ classDiagram
     RoomType "1" --> "*" Room : har
     Room "1" --> "*" Booking : bokas
     Guest "1" --> "*" Booking : gör
+    
 ```
 
 ## GDPR
